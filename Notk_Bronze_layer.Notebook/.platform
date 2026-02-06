@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "Notk_Bronze_layer"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f4f52c76-1d1e-9e01-46c5-15afa75dff01"
+  }
+}
